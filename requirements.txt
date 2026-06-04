@@ -1,0 +1,30 @@
+# Core data processing
+pandas==2.2.1
+pyarrow==15.0.2
+numpy==1.26.4
+
+# Common Crawl / WARC parsing
+warcio==1.7.4
+requests==2.31.0
+chardet==5.2.0
+
+# Deduplication
+datasketch==1.6.4
+
+# Language detection
+langdetect==1.0.9
+
+# HuggingFace ecosystem
+datasets==2.18.0
+huggingface_hub==0.22.2
+
+# Semantic deduplication (FAISS)
+faiss-cpu==1.8.0
+scikit-learn==1.4.1.post1
+
+# Synthetic data generation
+anthropic==0.21.3
+
+# Utilities
+tqdm==4.66.2
+nltk==3.8.1
